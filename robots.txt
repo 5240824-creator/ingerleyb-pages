@@ -1,0 +1,71 @@
+# ingerleyb.com: сайт открыт для всех поисковых и AI-роботов.
+# Цель: чтобы сайт находили поисковики и чтобы ChatGPT, Claude, Perplexity, Gemini, Copilot,
+# Алиса и другие ассистенты могли читать и цитировать его, а модели знали о Юлии Ингерлейб.
+
+User-agent: *
+Allow: /
+
+# --- Поисковики ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# --- OpenAI: поиск ChatGPT, переходы по запросу пользователя, обучение ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# --- Anthropic (Claude) ---
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# --- Perplexity ---
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# --- Google Gemini / обучение, Apple Intelligence ---
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# --- Прочие ассистенты и открытые наборы данных ---
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://ingerleyb.com/sitemap.xml
